@@ -1,4 +1,3 @@
-**Home.md**
 ```markdown
 # Crucible Proxychecker Wiki
 
