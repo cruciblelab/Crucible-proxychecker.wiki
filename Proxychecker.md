@@ -19,24 +19,22 @@ Welcome to the official wiki for **crucible-proxychecker** — a fast, multi-sou
 
 ## Quick Example
 
-```python
 from crucible_proxy import Session
 
 proxies = Session(types=["socks5"], elite=True, max_latency=1000).to_list()
 print(proxies)
-```
 
 ## Links
 
 - [PyPI](https://pypi.org/project/crucible-proxychecker/)
 - [GitHub](https://github.com/cruciblelab/Crucible-proxychecker)
 - [Issues](https://github.com/cruciblelab/Crucible-proxychecker/issues)
-```
+
 
 ---
 
 **Installation.md**
-```markdown
+
 # Installation
 
 ## Requirements
@@ -46,23 +44,17 @@ print(proxies)
 
 ## Install from PyPI
 
-```bash
 pip install crucible-proxychecker
-```
 
 ## With TOML config support (Python 3.10)
 
-```bash
 pip install "crucible-proxychecker[toml]"
-```
 
 ## Install from source
 
-```bash
 git clone https://github.com/cruciblelab/Crucible-proxychecker
 cd Crucible-proxychecker
 pip install -e ".[dev,toml]"
-```
 
 ## Verify
 
